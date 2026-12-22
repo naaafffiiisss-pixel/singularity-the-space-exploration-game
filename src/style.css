@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap');
+:root{font-family:'Rajdhani',sans-serif;color:#e8f3ff;background:#030611;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+html,body,#app{width:100%;height:100%;margin:0;overflow:hidden}
+canvas{display:block;width:100%;height:100%}
+#hud{position:fixed;inset:0;z-index:2;pointer-events:none;padding:28px 34px;background:linear-gradient(90deg,rgba(2,7,19,.72),transparent 55%),linear-gradient(0deg,rgba(2,7,19,.58),transparent 25%)}
+.brand{font:700 17px Orbitron,sans-serif;letter-spacing:.2em;color:#eaf7ff;text-shadow:0 0 18px #3aa9ff}
+.brand span{display:block;margin-top:7px;font:500 9px Rajdhani,sans-serif;letter-spacing:.38em;color:#69b9e9}
+.mission{position:absolute;top:32px;right:35px;font:600 11px Orbitron,sans-serif;letter-spacing:.12em;color:#8ddcff}
+.dot{display:inline-block;width:7px;height:7px;margin-right:9px;border-radius:50%;background:#4dffb4;box-shadow:0 0 12px #4dffb4}
+.readout{display:flex;gap:18px;align-items:center;margin-top:28px;font:600 10px Orbitron,sans-serif;letter-spacing:.12em;color:#7392b2}
+.readout strong{color:#d9f4ff;font-size:11px}
+.objective{position:absolute;left:34px;bottom:58px;color:#8ca9c5;font:600 10px Orbitron,sans-serif;letter-spacing:.16em}
+.objective b{display:block;margin-top:8px;color:#e7f8ff;font:600 17px Rajdhani,sans-serif;letter-spacing:.04em}
+.controls{position:absolute;right:34px;bottom:35px;color:#8aa7c5;font:600 9px Orbitron,sans-serif;letter-spacing:.08em}
+.controls i{color:#42d8ff;font-style:normal;padding:0 6px}
+#crosshair{position:fixed;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);color:rgba(142,225,255,.8);font:20px Orbitron,sans-serif;text-shadow:0 0 12px #30bfff;pointer-events:none}
+#message{position:fixed;z-index:4;left:50%;top:18%;transform:translate(-50%,-10px);opacity:0;padding:11px 18px;border:1px solid rgba(77,204,255,.35);background:rgba(4,20,38,.78);color:#a8eaff;font:600 10px Orbitron,sans-serif;letter-spacing:.1em;transition:.25s;pointer-events:none;white-space:nowrap}
+#message.visible{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){#hud{padding:18px}.mission{top:65px;left:18px;right:auto}.readout{margin-top:55px}.objective{left:18px;bottom:65px}.controls{left:18px;right:auto;bottom:25px;font-size:7px}.brand{font-size:13px}}
