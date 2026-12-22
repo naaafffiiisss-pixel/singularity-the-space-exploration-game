@@ -1,26 +1,15 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#050814" />
-    <meta name="description" content="Singularity — a space exploration game prototype." />
-    <title>SINGULARITY — Space Exploration</title>
-  </head>
-  <body>
-    <div id="app">
-      <div id="hud">
-        <div class="brand">SINGULARITY <span>EXPLORATION PROTOCOL</span></div>
-        <div class="mission"><span class="dot"></span> SECTOR 01 · SOL SYSTEM</div>
-        <div class="readout"><span>SHIP STATUS</span><strong id="ship-status">ONLINE</strong></div>
-        <div class="readout"><span>HOSTILE DRONES</span><strong id="enemy-count">03</strong></div>
-        <div class="objective">OBJECTIVE <b>Scan the unknown signal</b></div>
-        <div class="controls">WASD / ARROWS — MOVE <i>·</i> SPACE — FIRE <i>·</i> MOUSE — LOOK</div>
-      </div>
-      <div id="crosshair">+</div>
-      <div id="message">INITIALIZING FLIGHT SYSTEMS…</div>
-      <div id="damage-flash"></div>
-    </div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/><meta name="theme-color" content="#030713"/><meta name="description" content="SINGULARITY — cinematic 3D space exploration and combat."/><title>SINGULARITY // Deep Space Protocol</title></head>
+<body><main id="app">
+<section id="hud">
+ <header class="topbar"><a class="wordmark" href="#">SINGULARITY<span>DEEP SPACE PROTOCOL</span></a><div class="sector"><i></i> SECTOR 01 <b>/</b> SOL SYSTEM</div><div class="top-right">FLIGHT SYSTEM <strong id="ship-status">STANDBY</strong></div></header>
+ <aside class="left-panel"><div class="panel-label">VESSEL TELEMETRY</div><div class="metric"><span>HULL INTEGRITY</span><b id="health-value">100%</b></div><div class="meter"><i id="health-bar"></i></div><div class="metric"><span>ENERGY SHIELD</span><b id="shield-value">100%</b></div><div class="meter blue"><i id="shield-bar"></i></div><div class="metric"><span>VELOCITY</span><b id="speed-value">000 KM/S</b></div><div class="metric"><span>SECTOR WAVE</span><b id="wave-value">01</b></div><div class="metric"><span>HOSTILE CONTACTS</span><b id="enemy-count">04</b></div></aside>
+ <div id="crosshair"><span></span></div><div id="message"></div>
+ <div class="bottom-left"><div class="panel-label">MISSION DIRECTIVE <small>ACTIVE</small></div><h2 id="objective-text">Neutralize hostile drones</h2><p>Protect the research vessel. Investigate the unidentified deep-space transmission.</p><div class="scan-row"><span>SIGNAL ANALYSIS</span><button id="scan-button">INITIATE SCAN</button></div><div class="scan-track"><i id="scan-progress"></i></div></div>
+ <div class="bottom-right"><div class="radar-head">TACTICAL RADAR <span>LIVE</span></div><div id="radar"><div class="radar-ring r1"></div><div class="radar-ring r2"></div><div class="radar-cross"></div><i class="radar-player"></i><i class="radar-contact c1"></i><i class="radar-contact c2"></i><i class="radar-contact c3"></i></div><div class="radar-foot">LOCAL SPACE · 40 KM</div></div>
+ <footer class="controls"><span><b>W A S D</b> FLIGHT</span><span><b>SPACE</b> FIRE</span><span><b>SHIFT</b> BOOST</span><span><b>MOUSE</b> LOOK</span><span><b>ESC</b> PAUSE</span></footer>
+</section>
+<section id="start-screen" class="overlay"><div class="intro-card"><div class="eyebrow">EXPLORATION DIVISION // 2189</div><div class="big-logo">SINGULARITY</div><div class="intro-line"></div><h1>THE UNKNOWN<br/><em>IS CALLING.</em></h1><p>Beyond the edge of mapped space, a signal has awakened. Pilot your vessel, survive hostile machines, and uncover what waits in the dark.</p><button id="start-button">INITIALIZE MISSION <span>↗</span></button><div class="intro-meta"><span>FLIGHT SIMULATION</span><span>·</span><span>SECTOR 01</span><span>·</span><span>SOLO PROTOCOL</span></div></div><div class="corner-note">SYSTEMS CHECK // ALL SYSTEMS NOMINAL</div></section>
+<section id="pause-screen" class="overlay hidden"><div class="intro-card pause-card"><div class="eyebrow">FLIGHT CONTROL</div><h1 id="pause-title">MISSION PAUSED</h1><p id="pause-copy">Your vessel is holding position. Resume when ready, pilot.</p><button id="resume-button">RESUME MISSION</button><button id="restart-button" class="secondary">RESTART SECTOR</button></div></section>
+<div id="damage-flash"></div>
+</main><script type="module" src="/src/main.js"></script></body></html>
