@@ -1,31 +1,32 @@
-# SINGULARITY — Space Exploration Game
+# SINGULARITY — Deep Space Protocol
 
-A free-to-host browser prototype for a larger space exploration and science-fiction game.
+A browser-based 3D space exploration and combat prototype built with Three.js and Vite.
 
-## Current prototype
-- Real-time 3D scene rendered with Three.js.
-- A controllable spacecraft, a distant planet, and a star field.
-- Hostile robotic drones (no civilian or human targets).
-- Basic projectile combat and sector-clear feedback.
-- Responsive HUD.
-
-## Controls
-- **W / A / S / D** or **Arrow keys** — move the spacecraft.
-- **Space** — fire at hostile drones.
-- **Mouse movement** — subtle camera look.
-
-## Run locally
+## Play
+Install dependencies and run:
 ```bash
 npm install
 npm run dev
-```
-
-## Build
+``
+Build production assets:
 ```bash
 npm run build
-```
+npm run preview
+``
 
-The production output is generated in `dist/`. It can be deployed on Netlify's free tier with build command `npm run build` and publish directory `dist`.
+## Controls
+- **W A S D / Arrow keys** — steer the spacecraft
+- **Space** — fire at hostile drones
+- **Shift** — boost
+- **Mouse** — adjust camera view
+- **Esc** — pause / resume
 
-## Roadmap
-This is the first playable foundation, not the complete game. Planned systems include planetary exploration, base construction, robotics, spacecraft engineering, scientific instruments, astrophysics, black-hole research, gravitational-wave observation, and interstellar travel.
+## Current systems
+- Procedural star field, nebula clouds, textured planet, moon and asteroid field
+- Detailed player spacecraft with engine glow and cockpit
+- Hostile drone models, incoming projectiles, hit points and destruction particles
+- Hull and shield telemetry, mission HUD, tactical radar and signal scanner
+- Responsive layout and high-performance WebGL rendering
+
+## Deployment
+For Netlify: build command `npm run build`; publish directory `dist`. No paid assets or services are required. Google Fonts are an optional remote visual enhancement; system fallbacks are included.
