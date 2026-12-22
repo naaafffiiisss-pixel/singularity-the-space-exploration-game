@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050814" />
+    <meta name="description" content="Singularity — a space exploration game prototype." />
+    <title>SINGULARITY — Space Exploration</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="hud">
+        <div class="brand">SINGULARITY <span>EXPLORATION PROTOCOL</span></div>
+        <div class="mission"><span class="dot"></span> SECTOR 01 · SOL SYSTEM</div>
+        <div class="readout"><span>SHIP STATUS</span><strong id="ship-status">ONLINE</strong></div>
+        <div class="readout"><span>HOSTILE DRONES</span><strong id="enemy-count">03</strong></div>
+        <div class="objective">OBJECTIVE <b>Scan the unknown signal</b></div>
+        <div class="controls">WASD / ARROWS — MOVE <i>·</i> SPACE — FIRE <i>·</i> MOUSE — LOOK</div>
+      </div>
+      <div id="crosshair">+</div>
+      <div id="message">INITIALIZING FLIGHT SYSTEMS…</div>
+      <div id="damage-flash"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
